@@ -15,9 +15,8 @@ Rollup starts by taking a look at the file `lib/index.js`, then recursively grab
 
 ## Bundles
 The hackshell build process creates two bundle files, both which contain all of the code necessary to use hackshell.
-
 - `dist/hackshell.js` is a "legacy" bundle packaged in a format called a "[Universal Module Definition](https://github.com/umdjs/umd)" with support for what is more or less the lowest common denominator when it comes to JavaScript language features. In short, `hackshell.js` is suitable for dropping into a web-page or `require()`ing into virtually any version of Node, and it should "just work" without worrying about which JavaScript features the environment supports.
- - `dist/hackshell.mjs` is a more "modern" bundle which retains most of ES6 features, and is thus executable in browsers and Node environments which support them.
+- `dist/hackshell.mjs` is a more "modern" bundle which retains most of ES6 features, and is thus executable in browsers and Node environments which support them.
 
 ## Sourcemaps
 The build process also creates a `.map` file for every bundle it produces. These are called "sourcemaps", and they describe how bundled code relates to the code in the `lib` source files.
