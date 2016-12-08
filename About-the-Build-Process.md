@@ -7,6 +7,8 @@ More specifically, the hackshell source files in `lib` are written using relativ
 Transpiling removes a lot of the requirements necessary to run hackshell, and additionally ensures it can be used in Node.js and web-browsers alike (a requirement since hackshell is used both in the browser as well as server-side to power the hackdev editor).
 
 ## Build Process
+So what happens when you run `npm run build` in the project root?
+
 The build process starts by looking over the source files for potential problems and strange coding practices in a process known as "[linting](http://stackoverflow.com/questions/8503559/what-is-linting)" (here performed by the wonderful [ESLint](http://eslint.org/) project). It then reports any problems it encounters and where they are allowing contributors to address them if needed. This is a function often provided by [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment)s.
 
 If no obvious errors are found which would prevent hackshell from functioning properly, the source files are then passed to the [Rollup](http://rollupjs.org/) [module bundler](https://medium.freecodecamp.com/javascript-modules-part-2-module-bundling-5020383cf306).
