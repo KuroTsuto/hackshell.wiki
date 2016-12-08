@@ -1,9 +1,9 @@
 Before you can run hackshell, you'll need to take care of four simple steps. Once hackshell becomes more stable, I'll offer pre-built bundles which will eliminate a couple steps.
 
- 1 Install Node.js v6.9 and NPM
- 2 Obtain the hackshell source code
- 3 Install hackshell's development dependencies
- 4 Build the hackshell bundles
+1 Install Node.js v6.9 and NPM
+2 Obtain the hackshell source code
+3 Install hackshell's development dependencies
+4 Build the hackshell bundles
 
 ## 1. Node & NPM
 If you're unfamiliar with these products, [Node.js](https://nodejs.org/about/) provides a standalone JavaScript environment (leveraging the V8 JavaScript engine used in the Google Chrome web-browser), enabling systems to execute JavaScript code. In the last several years, Node has become something of a sensation and today powers many popular servers, websites, and development tools, among other things. [NPM](https://www.npmjs.com/) is a package manager (similar to `apt-get` in Ubuntu) for JavaScript. Typically packaged with Node, NPM enables developers to easily access a massive collection of JavaScript applications and modules, and create and distribute projects which depend on them without distributing all of the dependencies or requiring users to perform complicated configuration procedures.
