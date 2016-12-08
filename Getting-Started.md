@@ -1,3 +1,4 @@
+# Installing hackshell
 Before you can run hackshell, you'll need to take care of four simple steps. Once hackshell becomes more stable, I'll offer pre-built bundles which will eliminate a couple steps.
 
 1. Install Node.js v6.9 and NPM
