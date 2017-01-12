@@ -1,7 +1,7 @@
 Welcome to hackshell, sentience.
 
 ## What? ##
-hackshell is an effort to replicate the shell environment used in Drizzly Bear's game h a c k m u d. The idea is to create a stand-alone environment which can interpret JavaScript code written for the game, in a manner consistent with the game.
+hackshell is an effort to replicate the shell used in Drizzly Bear's game h a c k m u d. The idea is to create a stand-alone environment which can interpret JavaScript code written for the game, in a manner consistent with the game.
 
 ## Why? ##
 Each time you change something in your code for hackmud, it takes some number of seconds to `#up`load it into the game - and several more to execute it. A single persistent sentience will often have more than 10 individual scripts at any given time, each of which can take tens to hundreds of iterations to "get right" - this can eventually add up to hours of wasted time! To add insult to injury, when something goes wrong budding weavers often receive little more than a cryptic error message as a clue to point them towards the problem.
