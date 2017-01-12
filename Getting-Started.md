@@ -45,6 +45,10 @@ With a console in the hackshell root, execute
 ```bash
 npm run build
 ```
+and then
+```bash
+npm run build-cli
+```
 
 It will spit out some information about the build process (in all likelihood pointing out that some of my code doesn't look quite right per the standards that I've set), and then create a number of new files in a `dist` directory. And you're done - hackshell is ready to go!
 
